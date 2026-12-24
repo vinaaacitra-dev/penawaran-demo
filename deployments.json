@@ -8,7 +8,8 @@
       "createdAt": "2026-12-24T07:37:24.418Z",
       "expiresAt": "2026-12-24T08:37:24.418Z",
       "hours": 1,
-      "status": "active"
+      "status": "deleted",
+      "deletedAt": "2026-12-24T09:23:27.387Z"
     }
   ]
 }
